@@ -1,0 +1,6 @@
+@EnginiTask_HostAddress = http://localhost:5037
+
+GET {{EnginiTask_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
